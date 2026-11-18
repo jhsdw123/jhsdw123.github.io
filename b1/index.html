@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Answers — Spot the Difference for Seniors (Book 1) | SpotHunt Studio</title>
+<meta name="description" content="Answer checker for the SpotHunt Studio book Spot the Difference for Seniors: 58 Large Print Picture Puzzles.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800&display=swap">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4195261028421690" crossorigin="anonymous"></script>
+<style>
+:root{--cream:#fff8ec;--gold:#f5a91f;--gold-deep:#e28c00;--ink:#3b2a1a;--soft:#7a6450;--red:#e0262a;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#fff3d6,var(--cream) 40%);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-size:19px;line-height:1.5}
+header{display:flex;align-items:center;gap:14px;max-width:980px;margin:0 auto;padding:16px 16px 4px}
+header img{width:72px;height:auto}
+header h1{font-family:"Baloo 2",Nunito,sans-serif;font-size:clamp(22px,4.5vw,32px);margin:0;line-height:1.15}
+header p{margin:2px 0 0;color:var(--soft);font-size:16px}
+main{max-width:980px;margin:0 auto;padding:8px 16px 40px}
+.nav{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px 0 14px;flex-wrap:wrap}
+.nav button,.grid a{font:inherit;font-weight:800;border:0;border-radius:14px;cursor:pointer}
+.nav button{background:#fff;color:var(--ink);padding:12px 20px;box-shadow:0 3px 10px rgba(120,80,0,.15);font-size:20px;min-width:64px}
+.nav .num{font-family:"Baloo 2",sans-serif;font-size:30px;font-weight:800;min-width:170px;text-align:center}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:720px){.pics{grid-template-columns:1fr}}
+.pic{position:relative;background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(120,80,0,.15)}
+.pic img{display:block;width:100%;height:auto}
+.pic .tag{position:absolute;top:10px;left:10px;background:rgba(59,42,26,.85);color:#fff;font-weight:800;padding:4px 12px;border-radius:10px;font-size:16px}
+.pic svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.toggle{display:block;margin:16px auto 0;font:inherit;font-weight:800;font-size:20px;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;background:linear-gradient(135deg,#ffb92e,var(--gold-deep));color:#fff;box-shadow:0 6px 18px rgba(226,140,0,.35)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:10px;margin-top:12px}
+.grid a{display:flex;align-items:center;justify-content:center;height:64px;background:#fff;color:var(--ink);text-decoration:none;font-size:22px;box-shadow:0 3px 10px rgba(120,80,0,.12)}
+.more{margin-top:28px;background:#fff;border-radius:18px;padding:18px;text-align:center;box-shadow:0 3px 12px rgba(120,80,0,.1)}
+.more a{color:var(--gold-deep);font-weight:800}
+button:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/mascot.webp" alt="SpotHunt detective mouse">
+  <div><h1>Spot the Difference for Seniors</h1><p>Book 1 · Answer checker</p></div>
+</header>
+<main>
+  <section id="one" hidden>
+    <div class="nav">
+      <button type="button" id="prev" aria-label="Previous puzzle">◀</button>
+      <span class="num" id="title">Puzzle 1</span>
+      <button type="button" id="next" aria-label="Next puzzle">▶</button>
+    </div>
+    <div class="pics">
+      <div class="pic"><img id="ia" alt="Picture A (original)"><span class="tag">A · Original</span></div>
+      <div class="pic"><img id="ib" alt="Picture B with the 5 differences circled"><span class="tag">B · Answers</span><svg id="marks" viewBox="0 0 100 100" preserveAspectRatio="none"></svg></div>
+    </div>
+    <button type="button" class="toggle" id="toggle">Hide circles</button>
+  </section>
+  <section id="all">
+    <p style="text-align:center;font-weight:700">Choose a puzzle number from your book:</p>
+    <div class="grid" id="grid"></div>
+  </section>
+  <div class="more">More free puzzles every week — search <b>“SpotHunt”</b> on YouTube, or visit <a href="https://spothuntstudio.com/">spothuntstudio.com</a>.</div>
+</main>
+<script>
+(function(){
+  var D=[[[92.6,30.1,8.3],[59.6,30.5,6.7],[34.3,45.7,9.9],[24.5,79.7,7.9],[86.4,76.1,13.3]],[[20.4,51.9,5.5],[35.3,84.9,14.6],[69.7,51.7,7.9],[89.5,57.5,9.8],[55.5,59.5,14.1]],[[76,12.2,12.1],[12.4,37.4,10.7],[27.1,55,8.9],[23.4,77.1,10.5],[15.4,95.7,11.4]],[[20.1,30.5,12.6],[29.7,50.1,4.0],[47.2,36.6,4.4],[51.6,48,7.2],[11.6,92.8,9.3]],[[75.5,19.9,8.6],[55.4,39.9,6.0],[63.9,61.5,10.9],[40,78.4,8.3],[42.6,92.8,12.1]],[[24.6,41.2,13.7],[86.2,55,12.5],[92.8,74.6,9.3],[37,82.3,9.5],[13.5,87.7,6.1]],[[36.1,13.8,8.7],[12.2,13.9,6.0],[63.3,43.7,4.7],[58.6,64.5,13.9],[14.4,81.5,22.8]],[[31.8,47.3,8.9],[19.6,57.6,9.4],[63.2,30.5,10.1],[79,18.5,6.1],[88.6,10.6,8.9]],[[70.4,28.9,11.0],[80.4,69.9,9.7],[54.7,68,10.2],[44.9,89.9,10.5],[17.2,82.7,13.5]],[[32.9,5.9,19.5],[65.5,35.5,7.7],[79.2,72.4,10.6],[29,78.8,10.8],[14.1,50,10.9]],[[48.4,30.2,8.6],[65,32.2,8.6],[84.2,6.9,8.5],[97.4,56.9,12.4],[54.4,90,16.2]],[[77.4,17.7,9.7],[71,37.1,7.7],[14.3,74.1,8.7],[68.8,65.2,11.2],[79.9,85.4,14.0]],[[20.7,32.9,12.5],[11.9,63.6,8.6],[31.8,69.6,8.7],[64.1,74.9,7.6],[50.2,88.4,6.1]],[[42.5,3.1,7.8],[85.1,17.5,7.0],[79,73.5,18.5],[37.3,67.8,11.7],[68.7,97.3,8.3]],[[79.8,17.8,10.8],[15.8,43.4,12.5],[74.6,56.6,4.5],[59.2,68.6,11.0],[36.1,72.5,10.7]],[[91.7,45.3,10.2],[34.6,63,10.1],[52.8,52.9,8.5],[19.3,79.4,8.7],[86.2,78.3,16.6]],[[21.8,17.7,11.7],[55.6,14.9,10.1],[24.5,58.7,14.3],[40.9,71.3,6.9],[44.7,84,7.5]],[[45.6,51.2,11.6],[67.1,46.5,5.6],[86.2,19.1,8.0],[85.1,77.9,9.5],[36.7,76.1,12.8]],[[83.9,44.3,12.8],[67.2,66.3,6.6],[74.9,73.8,6.3],[11,53.7,6.2],[13.6,89.2,6.9]],[[88.4,33.5,13.1],[72.9,60.5,8.0],[77.9,92.8,8.7],[21,81.3,7.8],[6.7,92.8,7.6]],[[27.3,24.4,8.9],[61.4,23.3,9.8],[23.2,62.8,5.4],[40.3,64.1,9.4],[39.8,88.8,8.6]],[[8.5,35.1,11.4],[9.2,12.5,8.0],[55.8,17.1,11.4],[71.9,71,7.8],[74.5,93.7,9.9]],[[28.7,49.7,9.9],[87.3,25.7,4.6],[79,40.4,8.4],[33.5,83.4,10.9],[85.9,75.7,10.1]],[[91.5,15.8,15.9],[23.7,53.3,12.9],[67.9,59.2,9.9],[31.5,91.3,10.6],[14.7,83.8,7.9]],[[12.7,53.9,9.9],[48,27.8,18.1],[45.4,52.5,8.4],[54.6,72.2,16.0],[94.4,91.4,12.8]],[[62.7,25.7,10.8],[17.4,28.8,7.4],[50.5,74.9,7.7],[90.8,69.4,9.5],[93.9,45.3,6.7]],[[68.8,22.7,11.5],[32.4,29.6,6.4],[51.3,73.6,7.0],[16,80.1,14.9],[83.2,85.7,20.6]],[[83.9,28.5,15.6],[68.2,28.3,9.3],[64.7,87.9,12.2],[30.4,85.2,7.4],[36.8,94.8,8.9]],[[26,63.3,10.7],[8.3,72.9,9.7],[56.4,62.5,9.0],[78.4,45.7,12.5],[94.5,60,6.2]],[[11.1,38.4,11.7],[54.5,46.8,6.4],[53.3,75,8.2],[25.1,79.6,11.3],[75.1,89.9,12.2]],[[41.1,18.9,11.2],[94.7,12,11.0],[82.4,49.2,12.6],[64.3,65.3,12.6],[6.4,91.8,11.8]],[[56.5,26.2,10.6],[9.2,53.8,8.7],[18.8,75.2,5.6],[89.1,51.6,9.4],[79.6,75,12.2]],[[24.8,46.7,9.0],[66.6,47.3,9.7],[39.2,67.2,5.3],[4.1,73.2,5.6],[91.1,77.2,10.6]],[[51.7,21.9,7.0],[11.4,36.5,7.4],[50.2,55.3,14.7],[55.6,85.7,8.0],[23.8,93.1,6.9]],[[81.7,6.1,11.8],[42.2,31.5,6.1],[75.7,44.5,10.0],[31.2,59.8,10.7],[23.4,86.2,9.5]],[[18.8,51.5,7.6],[8.6,55,6.3],[21.8,75.2,11.8],[86.5,54.4,11.0],[86.2,81,19.4]],[[88.1,23.8,13.7],[62.4,11.3,9.4],[63,54.2,14.5],[29,71.6,16.2],[95.8,89.5,19.2]],[[70.8,44.6,14.3],[16.1,49,13.7],[35.1,75.7,12.3],[20.1,88.5,10.7],[61.1,92.3,11.4]],[[74.3,26.5,12.3],[55.8,29.6,7.9],[30.3,64.4,9.2],[13.9,68.7,8.2],[85.1,66,13.7]],[[37.9,40.7,8.3],[48.9,61.4,6.3],[35.1,70,7.0],[16.3,76.6,16.7],[61,90.6,17.9]],[[56.6,33.8,8.4],[90.9,26,13.9],[72.3,65.2,14.1],[85.1,90.1,6.6],[45.3,55,9.3]],[[16.5,40.3,8.9],[40.6,37.4,9.8],[14.7,62.7,9.7],[35.4,61.6,9.8],[51.6,54.2,8.9]],[[49.1,45.3,4.7],[53.9,63.3,5.3],[96.4,71.4,9.7],[80.9,89.6,12.4],[80.4,32.1,17.5]],[[65,29.3,18.4],[92.2,31.9,5.4],[41.8,66.6,8.3],[72.6,73.6,11.2],[42,88.8,13.8]],[[37.1,9.2,14.6],[88.2,24.3,10.5],[59.4,61.9,10.3],[24.9,57.6,12.1],[6.4,65.3,9.3]],[[46.6,80.1,8.6],[32,78.8,7.4],[13,81.3,10.1],[6.4,21.9,8.2],[90.1,37.7,7.2]],[[49.5,16.6,9.9],[10.7,43.9,11.6],[7.1,66.1,9.7],[37.5,61.7,9.1],[69,90.6,19.7]],[[72.4,16.6,7.1],[25.5,38.8,5.2],[5.2,68.9,9.1],[40.9,86.6,4.5],[81.3,58.1,7.5]],[[76.6,36.6,10.9],[24,48.7,7.4],[41.4,57.3,8.5],[82.6,73.6,8.0],[92.8,96.1,16.2]],[[75.5,28,10.6],[17.1,4.2,12.4],[52.8,49.5,7.6],[33.2,59.8,8.7],[77,79.7,9.8]],[[69.6,16.6,11.2],[37.5,20.2,6.1],[6.4,27.8,9.7],[30.1,46.4,15.2],[81.2,69,17.2]],[[66.5,35.5,8.0],[91.4,8.3,10.5],[90.4,48.4,11.0],[11.8,48.2,7.7],[15.5,61.7,4.6]],[[29.6,37.3,9.1],[81.5,32.6,7.9],[61.8,51.7,8.9],[39.3,63.3,9.5],[14.9,58,15.5]],[[41.7,55.3,16.3],[6.1,10.5,11.2],[7.7,65.6,13.2],[52.8,78,11.0],[82.8,80.5,11.5]],[[76.6,48.4,8.0],[83.9,64.5,9.5],[75.1,92,8.7],[49.1,73,11.0],[22.4,80.4,16.1]],[[11.6,34.7,10.9],[36.7,52.5,9.5],[77.7,62.7,16.8],[45.9,84.5,9.4],[8.5,94.2,15.4]],[[63.8,8.5,7.2],[62.1,20.9,9.9],[80.4,37.1,9.5],[43.6,62.1,13.9],[38.4,80.2,7.9]],[[29.3,28,8.9],[62.5,37.9,4.6],[53,52.9,6.6],[52.2,68.5,10.6],[90.1,68,12.0]]], N=D.length, shown=true, cur=0;
+  function pad(n){return (n<10?"0":"")+n}
+  var g=document.getElementById("grid");
+  for(var i=1;i<=N;i++){var a=document.createElement("a");a.href="?p="+i;a.textContent=i;g.appendChild(a)}
+  function marks(){
+    var s=document.getElementById("marks"); s.innerHTML="";
+    if(!shown) return;
+    D[cur-1].forEach(function(r){
+      [["#fff",1.6,.7],["#e0262a",0.9,1]].forEach(function(st){
+        var e=document.createElementNS("http://www.w3.org/2000/svg","circle");
+        e.setAttribute("cx",r[0]);e.setAttribute("cy",r[1]);e.setAttribute("r",r[2]);
+        e.setAttribute("fill","none");e.setAttribute("stroke",st[0]);e.setAttribute("stroke-width",st[1]);e.setAttribute("opacity",st[2]);
+        s.appendChild(e)});
+    });
+  }
+  function show(n){
+    if(!(n>=1&&n<=N)){document.getElementById("one").hidden=true;document.getElementById("all").hidden=false;return}
+    cur=n; document.getElementById("one").hidden=false; document.getElementById("all").hidden=true;
+    document.getElementById("title").textContent="Puzzle "+n;
+    document.getElementById("ia").src="img/"+pad(n)+"a.webp";
+    document.getElementById("ib").src="img/"+pad(n)+"b.webp";
+    document.getElementById("prev").disabled=n<=1; document.getElementById("next").disabled=n>=N;
+    marks(); history.replaceState(null,"","?p="+n); document.title="Puzzle "+n+" Answers — SpotHunt Studio";
+  }
+  document.getElementById("prev").onclick=function(){show(cur-1)};
+  document.getElementById("next").onclick=function(){show(cur+1)};
+  document.getElementById("toggle").onclick=function(){shown=!shown;this.textContent=shown?"Hide circles":"Show answers";marks()};
+  show(parseInt(new URLSearchParams(location.search).get("p"),10));
+})();
+</script>
+</body>
+</html>
